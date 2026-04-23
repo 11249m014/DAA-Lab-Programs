@@ -1,0 +1,14 @@
+Input:
+5
+0 2 0 13 0
+0 0 9 0 6
+0 0 0 5 15
+0 0 0 0 0
+0 0 0 0 0
+0 4
+
+Output:
+Enter the number of vertices: Enter the capacity matrix:
+Enter the source and sink: The maximum possible flow is 2
+
+Press ESC to exit...

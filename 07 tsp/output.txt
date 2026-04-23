@@ -1,0 +1,13 @@
+Input:
+5
+0 44 48 47 23
+43 0 33 47 14
+50 43 0 28 29
+16 19 46 0 21
+29 20 24 41 0
+
+Output:
+Enter the number of villages: Enter the cost matrix:
+Minimum cost: 120
+
+Press ESC to exit...

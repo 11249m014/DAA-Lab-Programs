@@ -1,0 +1,10 @@
+Input:
+8
+49 85 71 43 17 1 98 56
+
+Output:
+Enter number of elements: Enter elements:
+Sorted array:
+1 17 43 49 56 71 85 98 
+
+Press ESC to exit...

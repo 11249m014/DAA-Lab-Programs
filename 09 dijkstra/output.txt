@@ -1,0 +1,15 @@
+Input:
+4
+0 6 999 10
+6 0 4 19
+999 4 0 999
+10 19 999 0
+1
+
+Output:
+Enter number of vertices: Enter the cost matrix:
+Enter the starting node: Distance of node 0 from 1 is 6
+Distance of node 2 from 1 is 4
+Distance of node 3 from 1 is 16
+
+Press ESC to exit...

@@ -1,0 +1,15 @@
+Input:
+5
+13
+7 3 8 6 8
+
+Output:
+Enter number of items: Enter capacity of bins: Enter weights of items:
+Item 7 packed in bin 1
+Item 3 packed in bin 1
+Item 8 packed in bin 2
+Item 6 packed in bin 3
+Item 8 packed in bin 4
+Number of bins required: 4
+
+Press ESC to exit...

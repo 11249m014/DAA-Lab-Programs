@@ -1,0 +1,11 @@
+Input:
+5
+76 10 69 85 16
+85
+
+Output:
+Enter number of elements: Enter elements:
+Enter key: Element found @ position 4
+Total time taken for execution: 0.000000
+
+Press ESC to exit...
